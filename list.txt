@@ -44,5 +44,5 @@ FongMI线路.json|20261230|9.2K|https://gh-proxy.com/raw.githubusercontent.com//
 哈吉米.json|20261230|40.2K|https://17264.kstore.space/哈基米.png
 宝盒.json|20261230|26.1K|http://宝盒接口.top
 小虎斑.json|20261230|39.4K|http://hb.小虎斑.site:25252/仅供测试
-老张.json|20261229|8.7K|https://zhangqun1818.serv00.net/zq/api.json
+老张.json|20261230|8.7K|https://zhangqun1818.serv00.net/zq/api.json
 X4少儿频道.json|20261102|19.2K|https://0.wudaozhe.net/5/tv少儿.json
