@@ -50,6 +50,7 @@ py_yinhuaone|樱花｜动漫|type: 3|api: https://clun.top/py/yinhuaone.py
 爱听音乐py|♦｜爱听｜音乐|type: 3|api: https://chigua.eu.org/py/爱听音乐.py
 push_agent1|UC盘|type: 3|api: https://meow.668yun.top/api/s/qL9DBFJVAetJWLVTRCl5oLYzuInsydmL/网盘搜索.py
 影|影|type: 3|api: https://meow.668yun.top/api/s/PsiRUxXiULlCxTgXqicRIvzZV21bayx1/影探.py
+开心果|开心果|type: 3|api: https://mpimg.cn/down.php/620f57c1d2f9be766dfcf5eac230b5c1.py
 短剧搜|短剧搜|type: 3|api: https://meow.668yun.top/c/ngxlqOPlzeGo/短剧搜.py
 Emby|Emby|type: 3|api: https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py
 椰子|椰子|type: 3|api: https://mpimg.cn/down.php/4453c6cc5d2ad437663ea2b334593b52.py
